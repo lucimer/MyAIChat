@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunktestmode"]=self["webpackChunktestmode"]||[]).push([[594],{603:function(t,e,n){n.r(e),n.d(e,{default:function(){return i}});var u=n(6768);const s={class:"about"};function a(t,e){return(0,u.uX)(),(0,u.CE)("div",s,e[0]||(e[0]=[(0,u.Lk)("h1",null,"This is an about page",-1)]))}var r=n(1241);const c={},o=(0,r.A)(c,[["render",a]]);var i=o}}]);
+//# sourceMappingURL=about.168012bf.js.map
